@@ -1,0 +1,19 @@
+contiguous sub arrays or string
+
+slide an window reuse prev results
+frequ 
+update window on the the go 
+
+2 types 
+
+fixed sized window
+dynamic sized window
+- start and end 
+- sum , freq , dicionaries
+
+
+Tips:
+
+store what u are tracking
+use hashmaps
+expand from right and shrink from the left
